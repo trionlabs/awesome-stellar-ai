@@ -54,6 +54,7 @@ Awesome Stellar AI is independent and is not an official Stellar Development Fou
 
 - [Pulsar](https://github.com/benelabs/pulsar) - MCP server for Stellar and Soroban development, including account queries, transaction simulation, contract deployment, and transaction submission.
 - [Stellar Raven](https://github.com/kalepail/stellar-raven) - 🟡 Hosted MCP gateway that combines official Stellar documentation, live ecosystem data, community intelligence, and tested development playbooks ([live service](https://raven.stellar.buzz)).
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Marketplaces and Coordination
 
